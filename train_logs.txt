@@ -1,0 +1,153 @@
+Đã load checkpoint từ step 1916550
+Bắt đầu train từ step 1916550 → 10000000
+Lưu checkpoint tại step 1919672
+Kỷ lục mới: 1284.00 (tại step  1919672) (episode    1) - Đã lưu best_model.pth!
+Episode    1 | Steps:  1919672 | Reward TB: 1284.00 | Best: 1284.00 | ε: 0.0100
+Episode    2 | Steps:  1923024 | Reward TB: 1116.00 | Best: 1284.00 | ε: 0.0100
+Episode    3 | Steps:  1925121 | Reward TB:  964.00 | Best: 1284.00 | ε: 0.0100
+Episode    4 | Steps:  1926556 | Reward TB:  888.00 | Best: 1284.00 | ε: 0.0100
+Lưu checkpoint tại step 1931403
+Kỷ lục mới: 3540.00 (tại step  1931403) (episode    5) - Đã lưu best_model.pth!
+Episode    5 | Steps:  1931403 | Reward TB: 1418.40 | Best: 3540.00 | ε: 0.0100
+Episode    6 | Steps:  1933408 | Reward TB: 1380.00 | Best: 3540.00 | ε: 0.0100
+Episode    7 | Steps:  1936249 | Reward TB: 1446.86 | Best: 3540.00 | ε: 0.0100
+Episode    8 | Steps:  1938678 | Reward TB: 1451.50 | Best: 3540.00 | ε: 0.0100
+Episode    9 | Steps:  1940661 | Reward TB: 1438.22 | Best: 3540.00 | ε: 0.0100
+Episode   10 | Steps:  1944088 | Reward TB: 1516.00 | Best: 3540.00 | ε: 0.0100
+Episode   11 | Steps:  1949584 | Reward TB: 1712.80 | Best: 3540.00 | ε: 0.0100
+Episode   12 | Steps:  1953888 | Reward TB: 1834.00 | Best: 3540.00 | ε: 0.0100
+Episode   13 | Steps:  1957317 | Reward TB: 2048.40 | Best: 3540.00 | ε: 0.0100
+Episode   14 | Steps:  1961326 | Reward TB: 2285.20 | Best: 3540.00 | ε: 0.0100
+Episode   15 | Steps:  1965362 | Reward TB: 2147.20 | Best: 3540.00 | ε: 0.0100
+Episode   16 | Steps:  1969915 | Reward TB: 2342.40 | Best: 3540.00 | ε: 0.0100
+Episode   17 | Steps:  1972417 | Reward TB: 2295.60 | Best: 3540.00 | ε: 0.0100
+Episode   18 | Steps:  1974568 | Reward TB: 2285.20 | Best: 3540.00 | ε: 0.0100
+Episode   19 | Steps:  1978711 | Reward TB: 2438.00 | Best: 3540.00 | ε: 0.0100
+Lưu checkpoint tại step 1983853
+Kỷ lục mới: 4384.00 (tại step  1983853) (episode   20) - Đã lưu best_model.pth!
+Episode   20 | Steps:  1983853 | Reward TB: 2654.80 | Best: 4384.00 | ε: 0.0100
+Episode   21 | Steps:  1986164 | Reward TB: 2467.60 | Best: 4384.00 | ε: 0.0100
+Episode   22 | Steps:  1988246 | Reward TB: 2370.40 | Best: 4384.00 | ε: 0.0100
+Episode   23 | Steps:  1990314 | Reward TB: 2228.00 | Best: 4384.00 | ε: 0.0100
+Episode   24 | Steps:  1992933 | Reward TB: 2110.00 | Best: 4384.00 | ε: 0.0100
+Episode   25 | Steps:  1995108 | Reward TB: 2027.20 | Best: 4384.00 | ε: 0.0100
+Episode   26 | Steps:  1996896 | Reward TB: 1812.80 | Best: 4384.00 | ε: 0.0100
+Lưu checkpoint tại step 2000000
+Lưu checkpoint tại step 2000000
+Episode   27 | Steps:  2000186 | Reward TB: 1854.40 | Best: 4384.00 | ε: 0.0100
+Episode   28 | Steps:  2001977 | Reward TB: 1854.40 | Best: 4384.00 | ε: 0.0100
+Episode   29 | Steps:  2003884 | Reward TB: 1682.40 | Best: 4384.00 | ε: 0.0100
+Episode   30 | Steps:  2005961 | Reward TB: 1382.00 | Best: 4384.00 | ε: 0.0100
+Episode   31 | Steps:  2009143 | Reward TB: 1588.80 | Best: 4384.00 | ε: 0.0100
+Episode   32 | Steps:  2010540 | Reward TB: 1555.20 | Best: 4384.00 | ε: 0.0100
+Episode   33 | Steps:  2012613 | Reward TB: 1550.40 | Best: 4384.00 | ε: 0.0100
+Episode   34 | Steps:  2015009 | Reward TB: 1494.00 | Best: 4384.00 | ε: 0.0100
+Episode   35 | Steps:  2017271 | Reward TB: 1498.80 | Best: 4384.00 | ε: 0.0100
+Episode   36 | Steps:  2021017 | Reward TB: 1685.20 | Best: 4384.00 | ε: 0.0100
+Episode   37 | Steps:  2022484 | Reward TB: 1586.00 | Best: 4384.00 | ε: 0.0100
+Episode   38 | Steps:  2025043 | Reward TB: 1653.60 | Best: 4384.00 | ε: 0.0100
+Episode   39 | Steps:  2027439 | Reward TB: 1672.80 | Best: 4384.00 | ε: 0.0100
+Episode   40 | Steps:  2029338 | Reward TB: 1672.80 | Best: 4384.00 | ε: 0.0100
+Episode   41 | Steps:  2033449 | Reward TB: 1642.00 | Best: 4384.00 | ε: 0.0100
+Episode   42 | Steps:  2036668 | Reward TB: 1705.20 | Best: 4384.00 | ε: 0.0100
+Episode   43 | Steps:  2041284 | Reward TB: 1866.40 | Best: 4384.00 | ε: 0.0100
+Episode   44 | Steps:  2043824 | Reward TB: 1943.60 | Best: 4384.00 | ε: 0.0100
+Episode   45 | Steps:  2047611 | Reward TB: 2032.80 | Best: 4384.00 | ε: 0.0100
+Episode   46 | Steps:  2049590 | Reward TB: 1884.80 | Best: 4384.00 | ε: 0.0100
+Episode   47 | Steps:  2051437 | Reward TB: 1937.60 | Best: 4384.00 | ε: 0.0100
+Episode   48 | Steps:  2055684 | Reward TB: 2006.80 | Best: 4384.00 | ε: 0.0100
+Episode   49 | Steps:  2058591 | Reward TB: 2011.60 | Best: 4384.00 | ε: 0.0100
+Episode   50 | Steps:  2061309 | Reward TB: 2053.20 | Best: 4384.00 | ε: 0.0100
+Episode   51 | Steps:  2065274 | Reward TB: 2070.00 | Best: 4384.00 | ε: 0.0100
+Episode   52 | Steps:  2068408 | Reward TB: 2137.60 | Best: 4384.00 | ε: 0.0100
+Episode   53 | Steps:  2072080 | Reward TB: 2168.40 | Best: 4384.00 | ε: 0.0100
+Episode   54 | Steps:  2077615 | Reward TB: 2328.80 | Best: 4384.00 | ε: 0.0100
+Episode   55 | Steps:  2079320 | Reward TB: 2239.60 | Best: 4384.00 | ε: 0.0100
+Episode   56 | Steps:  2082860 | Reward TB: 2387.60 | Best: 4384.00 | ε: 0.0100
+Episode   57 | Steps:  2085007 | Reward TB: 2392.40 | Best: 4384.00 | ε: 0.0100
+Episode   58 | Steps:  2086764 | Reward TB: 2246.00 | Best: 4384.00 | ε: 0.0100
+Episode   59 | Steps:  2088903 | Reward TB: 2246.00 | Best: 4384.00 | ε: 0.0100
+Episode   60 | Steps:  2092403 | Reward TB: 2374.80 | Best: 4384.00 | ε: 0.0100
+Episode   61 | Steps:  2094249 | Reward TB: 2182.00 | Best: 4384.00 | ε: 0.0100
+Lưu checkpoint tại step 2098422
+Kỷ lục mới: 4470.00 (tại step  2098422) (episode   62) - Đã lưu best_model.pth!
+Episode   62 | Steps:  2098422 | Reward TB: 2413.00 | Best: 4470.00 | ε: 0.0100
+Lưu checkpoint tại step 2100000
+Lưu checkpoint tại step 2100000
+Episode   63 | Steps:  2101049 | Reward TB: 2293.40 | Best: 4470.00 | ε: 0.0100
+Episode   64 | Steps:  2103055 | Reward TB: 2122.60 | Best: 4470.00 | ε: 0.0100
+Episode   65 | Steps:  2104621 | Reward TB: 2108.20 | Best: 4470.00 | ε: 0.0100
+Episode   66 | Steps:  2108779 | Reward TB: 2170.20 | Best: 4470.00 | ε: 0.0100
+Episode   67 | Steps:  2110528 | Reward TB: 2165.40 | Best: 4470.00 | ε: 0.0100
+Episode   68 | Steps:  2113060 | Reward TB: 2242.60 | Best: 4470.00 | ε: 0.0100
+Episode   69 | Steps:  2116740 | Reward TB: 2413.00 | Best: 4470.00 | ε: 0.0100
+Episode   70 | Steps:  2118004 | Reward TB: 2189.80 | Best: 4470.00 | ε: 0.0100
+Episode   71 | Steps:  2119600 | Reward TB: 2151.40 | Best: 4470.00 | ε: 0.0100
+Episode   72 | Steps:  2121809 | Reward TB: 1842.40 | Best: 4470.00 | ε: 0.0100
+Episode   73 | Steps:  2123686 | Reward TB: 1750.80 | Best: 4470.00 | ε: 0.0100
+Episode   74 | Steps:  2125924 | Reward TB: 1693.60 | Best: 4470.00 | ε: 0.0100
+Episode   75 | Steps:  2128634 | Reward TB: 1744.40 | Best: 4470.00 | ε: 0.0100
+Episode   76 | Steps:  2131811 | Reward TB: 1671.20 | Best: 4470.00 | ε: 0.0100
+Episode   77 | Steps:  2133758 | Reward TB: 1666.40 | Best: 4470.00 | ε: 0.0100
+Episode   78 | Steps:  2135215 | Reward TB: 1579.60 | Best: 4470.00 | ε: 0.0100
+Episode   79 | Steps:  2137501 | Reward TB: 1385.20 | Best: 4470.00 | ε: 0.0100
+Episode   80 | Steps:  2139056 | Reward TB: 1394.80 | Best: 4470.00 | ε: 0.0100
+Episode   81 | Steps:  2141791 | Reward TB: 1511.20 | Best: 4470.00 | ε: 0.0100
+Episode   82 | Steps:  2143896 | Reward TB: 1511.20 | Best: 4470.00 | ε: 0.0100
+Episode   83 | Steps:  2145770 | Reward TB: 1525.60 | Best: 4470.00 | ε: 0.0100
+Episode   84 | Steps:  2147527 | Reward TB: 1511.20 | Best: 4470.00 | ε: 0.0100
+Episode   85 | Steps:  2152232 | Reward TB: 1756.80 | Best: 4470.00 | ε: 0.0100
+Episode   86 | Steps:  2153845 | Reward TB: 1630.40 | Best: 4470.00 | ε: 0.0100
+Episode   87 | Steps:  2158087 | Reward TB: 1844.00 | Best: 4470.00 | ε: 0.0100
+Episode   88 | Steps:  2161335 | Reward TB: 1952.40 | Best: 4470.00 | ε: 0.0100
+Episode   89 | Steps:  2163756 | Reward TB: 2054.40 | Best: 4470.00 | ε: 0.0100
+Episode   90 | Steps:  2166871 | Reward TB: 2175.60 | Best: 4470.00 | ε: 0.0100
+Episode   91 | Steps:  2168280 | Reward TB: 2035.20 | Best: 4470.00 | ε: 0.0100
+Episode   92 | Steps:  2170135 | Reward TB: 2035.20 | Best: 4470.00 | ε: 0.0100
+Episode   93 | Steps:  2171653 | Reward TB: 2040.00 | Best: 4470.00 | ε: 0.0100
+Episode   94 | Steps:  2173770 | Reward TB: 2096.00 | Best: 4470.00 | ε: 0.0100
+Episode   95 | Steps:  2174993 | Reward TB: 1775.60 | Best: 4470.00 | ε: 0.0100
+Episode   96 | Steps:  2176795 | Reward TB: 1770.40 | Best: 4470.00 | ε: 0.0100
+Episode   97 | Steps:  2178751 | Reward TB: 1576.80 | Best: 4470.00 | ε: 0.0100
+Episode   98 | Steps:  2180501 | Reward TB: 1487.60 | Best: 4470.00 | ε: 0.0100
+Episode   99 | Steps:  2182829 | Reward TB: 1446.00 | Best: 4470.00 | ε: 0.0100
+Episode  100 | Steps:  2186366 | Reward TB: 1560.80 | Best: 4470.00 | ε: 0.0100
+Episode  101 | Steps:  2189156 | Reward TB: 1675.20 | Best: 4470.00 | ε: 0.0100
+Episode  102 | Steps:  2191050 | Reward TB: 1670.40 | Best: 4470.00 | ε: 0.0100
+Episode  103 | Steps:  2194410 | Reward TB: 1828.80 | Best: 4470.00 | ε: 0.0100
+Lưu checkpoint tại step 2199262
+Kỷ lục mới: 4680.00 (tại step  2199262) (episode  104) - Đã lưu best_model.pth!
+Episode  104 | Steps:  2199262 | Reward TB: 2117.20 | Best: 4680.00 | ε: 0.0100
+Lưu checkpoint tại step 2200000
+Lưu checkpoint tại step 2200000
+Episode  105 | Steps:  2200994 | Reward TB: 2155.60 | Best: 4680.00 | ε: 0.0100
+Episode  106 | Steps:  2204476 | Reward TB: 2267.60 | Best: 4680.00 | ε: 0.0100
+Episode  107 | Steps:  2207504 | Reward TB: 2335.20 | Best: 4680.00 | ε: 0.0100
+Episode  108 | Steps:  2209318 | Reward TB: 2335.20 | Best: 4680.00 | ε: 0.0100
+Episode  109 | Steps:  2212567 | Reward TB: 2376.80 | Best: 4680.00 | ε: 0.0100
+Episode  110 | Steps:  2215088 | Reward TB: 2236.00 | Best: 4680.00 | ε: 0.0100
+Episode  111 | Steps:  2217138 | Reward TB: 2184.00 | Best: 4680.00 | ε: 0.0100
+Episode  112 | Steps:  2218755 | Reward TB: 2164.80 | Best: 4680.00 | ε: 0.0100
+Episode  113 | Steps:  2220654 | Reward TB: 2001.60 | Best: 4680.00 | ε: 0.0100
+Episode  114 | Steps:  2222695 | Reward TB: 1671.60 | Best: 4680.00 | ε: 0.0100
+Episode  115 | Steps:  2225468 | Reward TB: 1814.00 | Best: 4680.00 | ε: 0.0100
+Lưu checkpoint tại step 2229294
+Kỷ lục mới: 4830.00 (tại step  2229294) (episode  116) - Đã lưu best_model.pth!
+Episode  116 | Steps:  2229294 | Reward TB: 2041.80 | Best: 4830.00 | ε: 0.0100
+Episode  117 | Steps:  2231166 | Reward TB: 1963.80 | Best: 4830.00 | ε: 0.0100
+Episode  118 | Steps:  2233518 | Reward TB: 2021.00 | Best: 4830.00 | ε: 0.0100
+Episode  119 | Steps:  2237099 | Reward TB: 2183.40 | Best: 4830.00 | ε: 0.0100
+Episode  120 | Steps:  2238348 | Reward TB: 2083.40 | Best: 4830.00 | ε: 0.0100
+Episode  121 | Steps:  2242247 | Reward TB: 2172.60 | Best: 4830.00 | ε: 0.0100
+Episode  122 | Steps:  2244528 | Reward TB: 2227.80 | Best: 4830.00 | ε: 0.0100
+Episode  123 | Steps:  2246792 | Reward TB: 2237.40 | Best: 4830.00 | ε: 0.0100
+Episode  124 | Steps:  2249486 | Reward TB: 2310.20 | Best: 4830.00 | ε: 0.0100
+Episode  125 | Steps:  2251510 | Reward TB: 2167.80 | Best: 4830.00 | ε: 0.0100
+Episode  126 | Steps:  2253417 | Reward TB: 1803.60 | Best: 4830.00 | ε: 0.0100
+Episode  127 | Steps:  2255494 | Reward TB: 1855.60 | Best: 4830.00 | ε: 0.0100
+Episode  128 | Steps:  2259154 | Reward TB: 1940.80 | Best: 4830.00 | ε: 0.0100
+Episode  129 | Steps:  2260674 | Reward TB: 1690.80 | Best: 4830.00 | ε: 0.0100
+Episode  130 | Steps:  2263191 | Reward TB: 1790.80 | Best: 4830.00 | ε: 0.0100
+Episode  131 | Steps:  2264295 | Reward TB: 1648.80 | Best: 4830.00 | ε: 0.0100
+Episode  132 | Steps:  2266248 | Reward TB: 1608.00 | Best: 4830.00 | ε: 0.0100
+Episode  133 | Steps:  2269937 | Reward TB: 1697.20 | Best: 4830.00 | ε: 0.0100
